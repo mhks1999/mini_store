@@ -1,0 +1,25 @@
+[
+    {
+        "date": "2026-06-08 16:42:03",
+        "items": [
+            {
+                "name": "fan",
+                "quantity": 1,
+                "price": 1000.0
+            }
+        ],
+        "total_amount": 1000.0
+    },
+    {
+        "customer_username": "muhammad",
+        "date": "2026-06-08 17:20:34",
+        "items": [
+            {
+                "name": "mouse",
+                "quantity": 1,
+                "price": 100.0
+            }
+        ],
+        "total_amount": 100.0
+    }
+]

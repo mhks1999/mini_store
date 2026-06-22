@@ -1,0 +1,32 @@
+[
+    {
+        "name": "mouse",
+        "price": 100.0,
+        "stock": 4,
+        "category": "computer accesories"
+    },
+    {
+        "name": "keyboard",
+        "price": 400.0,
+        "stock": 5,
+        "category": "computer accesories"
+    },
+    {
+        "name": "bag",
+        "price": 50.0,
+        "stock": 4,
+        "category": "cloths"
+    },
+    {
+        "name": "shoes",
+        "price": 40.0,
+        "stock": 2,
+        "category": "cloths"
+    },
+    {
+        "name": "fan",
+        "price": 1000.0,
+        "stock": 0,
+        "category": "home accesories"
+    }
+]
